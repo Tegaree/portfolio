@@ -1,10 +1,10 @@
 # Tegar Eka Saputra
 
 Lulusan S1 Teknik Informatika (IPK 3.64) dengan latar belakang DKV. Memadukan desain UI/UX dan pengembangan web, dari wireframe di Figma sampai website responsif dengan Laravel dan Next.js.
-
-**Portfolio:** https://tegar-portfolio.framer.website/
-**Email:** tegarsap767@gmail.com
-**LinkedIn:** https://www.linkedin.com/in/tegarrre
+- **Portfolio:** https://tegar-portfolio.framer.website/
+- **Email:** tegarsap767@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/tegarrre
+- **PDF:** [Download Portfolio (PDF)](Portfolio_Tegar_Eka_Saputra_2026.pdf)
 
 ## Tech Stack
 Figma, HTML, CSS, JavaScript, TypeScript, PHP (Laravel), Next.js, Tailwind, shadcn/ui, MySQL, Supabase, Leaflet.js, Git
