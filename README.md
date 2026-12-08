@@ -15,7 +15,6 @@ Figma, HTML, CSS, JavaScript, TypeScript, PHP (Laravel), Next.js, Tailwind, shad
 Website resmi sekolah dengan 12 halaman (beranda, profil, berita, PPDB, galeri, prestasi, kontak, login, dll.), dirancang dan dibangun saat kerja praktik.
 - **Tools:** Figma, HTML, CSS, JavaScript, Laravel Blade, Git
 - **Hasil:** 12 halaman dan fitur selesai dalam 6 bulan, desain direvisi berdasarkan umpan balik guru
-- **Demo:** [link jika ada]
 
 ### 2. Sistem Pendukung Keputusan Penentuan Agen Baru (2025-2026)
 Sistem web untuk menentukan lokasi pembukaan agen berdasarkan data titik pelanggan, memakai K-Means dan peta interaktif.
@@ -25,7 +24,7 @@ Sistem web untuk menentukan lokasi pembukaan agen berdasarkan data titik pelangg
 ### 3. Website CMS Fourmi Parfum (2026)
 Website brand parfum dengan konten yang bisa diubah pemilik lewat panel admin tanpa menyentuh kode.
 - **Tools:** Figma, TypeScript, Next.js, Tailwind, shadcn/ui, Supabase, Git
-- **Demo:** [link live jika ada]
+- Sedang dalam tahap pengembangan
 
 ### 4. Landing Page Fashion (2025)
 Landing page promo Ramadan dari tugas Bootcamp Web Developer Series 11.0 (Dibimbing), desain Figma diimplementasikan sesuai pixel.
